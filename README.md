@@ -41,7 +41,7 @@ claude
 
 ```toml
 model_provider = "llmapi"
-model = "gpt-6-astra"
+model = "gpt-6.3-astra"
 
 [model_providers.llmapi]
 name = "LLMAPI"
