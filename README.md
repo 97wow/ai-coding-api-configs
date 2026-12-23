@@ -2,9 +2,9 @@
 
 Copy-pasteable configuration templates and concrete error fixes for connecting mainstream AI coding tools to an **Anthropic / OpenAI-compatible API gateway** such as [**llmapi.pro**](https://llmapi.pro).
 
-> **Quick Links**: [Live Docs](https://llmapi.pro/docs) · [Claude Code Guide](https://llmapi.pro/docs/claude-code) · [Interactive Setup Tool](https://llmapi.pro/tools/api-setup) · [All 52 Live Models](https://llmapi.pro/all-models) · [Models & Pricing](https://llmapi.pro/plans) · [Antigravity Guide](https://llmapi.pro/docs/antigravity) · [`llms.txt`](https://llmapi.pro/llms.txt)
+> **Quick Links**: [Live Docs](https://llmapi.pro/docs) · [Claude Code Guide](https://llmapi.pro/docs/claude-code) · [Interactive Setup Tool](https://llmapi.pro/tools/api-setup) · [All 54 Live Models](https://llmapi.pro/all-models) · [Models & Pricing](https://llmapi.pro/plans) · [Antigravity Guide](https://llmapi.pro/docs/antigravity) · [`llms.txt`](https://llmapi.pro/llms.txt)
 
-> **Model Selection & Quota Weighting (2026-12-20)**: Flagship models (`claude-opus-5-5`, `claude-fable-5-2`, `gpt-6.3-astra`, `gemini-4-neon`) use `3x` subscription quota weight for deep multi-file refactoring; standard models (`claude-sonnet-5-5`, `claude-haiku-5-5`, `gpt-6.2-sol`, `gemini-3.8-flash`, `deepseek-v4.1-flash`) stay at `1x` for high-frequency daily coding. Existing API keys require no changes.
+> **Model Selection & Quota Weighting (2026-12-20)**: Flagship models (`claude-opus-5-5`, `claude-fable-5-2`, `gpt-6.3-astra`, `gemini-4-neon`) use `3x` subscription quota weight for deep multi-file refactoring; standard models (`claude-sonnet-5-6`, `claude-sonnet-5-5`, `claude-haiku-5-5`, `gpt-6.2-sol`, `gemini-3.8-flash`, `deepseek-v4.1-flash`) stay at `1x` for high-frequency daily coding. Existing API keys require no changes.
 
 ---
 
