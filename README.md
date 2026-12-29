@@ -8,6 +8,25 @@ Copy-pasteable configuration templates and concrete error fixes for connecting m
 
 ---
 
+<!-- AUTO-SYNC:START -->
+## Live Model Catalog Snapshot (Auto-Synced Daily · `2026-12-29`)
+
+- **Live Models Verified**: **`54`** via [`GET /v1/models`](https://llmapi.pro/v1/models) (`HTTP 200`, `1076ms`) · [`/llms.txt`](https://llmapi.pro/llms.txt) (`200 OK`)
+- **Full Spec Matrix**: See [**`MODELS_MATRIX.md`**](./MODELS_MATRIX.md) · [**中文配置指南 `README_CN.md`**](./README_CN.md)
+- **3-Second Endpoint Doctor CLI**: [`97wow/claude-code-relay-doctor`](https://github.com/97wow/claude-code-relay-doctor)
+
+| Model Family | Live Count | Protocol Compatibility | Representative Model IDs |
+| :--- | :---: | :--- | :--- |
+| **Anthropic Claude** | 14 | Anthropic `/v1/messages` + OpenAI `/v1/chat/completions` | `claude-fable-5`, `claude-fable-5-1`, `claude-fable-5-2` |
+| **OpenAI GPT** | 15 | OpenAI `/v1/responses` + `/v1/chat/completions` | `gpt-5.4`, `gpt-5.4-mini`, `gpt-5.5` |
+| **Google Gemini** | 11 | OpenAI `/v1/chat/completions` + Gemini native | `gemini-3.1-flash-lite`, `gemini-3.1-pro-preview`, `gemini-3.5-flash` |
+| **DeepSeek** | 2 | OpenAI `/v1/chat/completions` | `deepseek-v4.1-flash`, `deepseek-v4.1-flash-1214` |
+| **Qwen** | 1 | OpenAI `/v1/chat/completions` | `qwen3.8-max` |
+| **Other** | 11 | OpenAI `/v1/chat/completions` | `grok-3`, `grok-4`, `grok-4-fast` |
+<!-- AUTO-SYNC:END -->
+
+---
+
 ## 1. Claude Code CLI (macOS / Linux / Windows)
 
 ### Environment Variables (macOS / Linux)
