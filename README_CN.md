@@ -7,9 +7,9 @@
 ---
 
 <!-- AUTO-SYNC:START -->
-## 实时模型目录快照（每日自动同步 · `2026-12-30`）
+## 实时模型目录快照（每日自动同步 · `2026-12-31`）
 
-- **在线模型实测数**：**`54`**（来源：[`GET /v1/models`](https://llmapi.pro/v1/models)，`HTTP 200`，`1314ms`）
+- **在线模型实测数**：**`54`**（来源：[`GET /v1/models`](https://llmapi.pro/v1/models)，`HTTP 200`，`508ms`）
 - **完整 54+ 模型参数与协议矩阵**：查看 [**`MODELS_MATRIX.md`**](./MODELS_MATRIX.md) · [**English `README.md`**](./README.md)
 - **3 秒端点诊断 CLI**：[`97wow/claude-code-relay-doctor`](https://github.com/97wow/claude-code-relay-doctor)
 
