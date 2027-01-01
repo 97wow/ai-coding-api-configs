@@ -9,9 +9,9 @@ Copy-pasteable configuration templates and concrete error fixes for connecting m
 ---
 
 <!-- AUTO-SYNC:START -->
-## Live Model Catalog Snapshot (Auto-Synced Daily · `2026-12-31`)
+## Live Model Catalog Snapshot (Auto-Synced Daily · `2027-01-01`)
 
-- **Live Models Verified**: **`54`** via [`GET /v1/models`](https://llmapi.pro/v1/models) (`HTTP 200`, `508ms`) · [`/llms.txt`](https://llmapi.pro/llms.txt) (`200 OK`)
+- **Live Models Verified**: **`54`** via [`GET /v1/models`](https://llmapi.pro/v1/models) (`HTTP 200`, `663ms`) · [`/llms.txt`](https://llmapi.pro/llms.txt) (`200 OK`)
 - **Full Spec Matrix**: See [**`MODELS_MATRIX.md`**](./MODELS_MATRIX.md) · [**中文配置指南 `README_CN.md`**](./README_CN.md)
 - **3-Second Endpoint Doctor CLI**: [`97wow/claude-code-relay-doctor`](https://github.com/97wow/claude-code-relay-doctor)
 
