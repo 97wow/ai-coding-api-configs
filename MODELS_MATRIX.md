@@ -1,6 +1,6 @@
 # Live Multi-Model Catalog & Protocol Matrix (54 Models)
 
-> **Auto-verified on 2027-01-01 (UTC)** against live [`https://llmapi.pro/v1/models`](https://llmapi.pro/v1/models) (`HTTP 200`, `663ms`) and [`llms.txt`](https://llmapi.pro/llms.txt) (`200 OK`).
+> **Auto-verified on 2027-01-02 (UTC)** against live [`https://llmapi.pro/v1/models`](https://llmapi.pro/v1/models) (`HTTP 200`, `2274ms`) and [`llms.txt`](https://llmapi.pro/llms.txt) (`200 OK`).
 >
 > For CLI setup snippets (`Claude Code`, `Codex CLI`, `Cursor`, `Cline`, `Roo Code`), see [README.md](./README.md) or [中文说明 README_CN.md](./README_CN.md).
 
